@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover-16x9.jpg" alt="cldcde — The unofficial community hub for Claude Code plugins, skills, extensions, MCP servers, and some really experimental" width="100%" />
+</p>
+
 # CLDCDE - Claude Code Development Environment
 
 The complete productivity suite for Claude Code developers. **40+ CLI shortcuts**, **real-time context monitoring**, and a community platform for extensions and resources.
